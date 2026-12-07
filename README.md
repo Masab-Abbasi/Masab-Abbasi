@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:1a1a2e,100:0f2027&height=210&section=header&text=Masab%20Abbasi&fontSize=48&fontColor=39FF14&fontAlignY=35&desc=Offensive%20Security%20%7C%20Red%20Teaming%20%7C%20CTF%20Player&descAlignY=55&descAlign=50&animation=fadeIn" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:1a1a2e,100:0f2027&height=210&section=header&text=Masab%20Haroon&fontSize=48&fontColor=39FF14&fontAlignY=35&desc=Offensive%20Security%20%7C%20Red%20Teaming%20%7C%20CTF%20Player&descAlignY=55&descAlign=50&animation=fadeIn" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=39FF14&center=true&vCenter=true&width=650&lines=Offensive+Security+%2F+Red+Teaming+Practitioner;Web+App+%7C+Network+%7C+Active+Directory;Top+1%25+TryHackMe+%7C+International+CTF+Player+(CTFtime);I+don't+run+exploits+%E2%80%94+I+chain+them." />
 
