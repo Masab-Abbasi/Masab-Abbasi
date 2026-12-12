@@ -130,6 +130,6 @@ Tools are the easy part. What separates a scanner run from a real compromise is 
 
 ### 🔥 Compromise the domain. Then explain how.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0f2027,50:1a1a2e,100:0f2027&amp;height=130&amp;section=footer" alt="" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0f2027,50:1a1a2e,100:0f2027&amp;height=140&amp;section=footer&amp;text=COMPROMISE%20THE%20DOMAIN.%20THEN%20EXPLAIN%20HOW.&amp;fontSize=22&amp;fontColor=39FF14&amp;fontAlignY=70" alt="Compromise the domain. Then explain how." width="100%" />
 
 </div>
