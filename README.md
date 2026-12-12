@@ -94,7 +94,7 @@ Tools are the easy part. What separates a scanner run from a real compromise is 
 <table>
   <tr>
     <td align="center">
-      <img src="https://github-readme-stats.vercel.app/api?username=Masab-Abbasi&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=39FF14&amp;text_color=C9D1D9&amp;icon_color=39FF14&amp;ring_color=39FF14&amp;include_all_commits=true" alt="Masab-Abbasi GitHub stats card" height="165" />
+      <img src="https://github-readme-stats.vercel.app/api?username=Masab-Abbasi&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=39FF14&amp;text_color=C9D1D9&amp;icon_color=39FF14&amp;ring_color=39FF14" alt="Masab-Abbasi GitHub stats card" height="165" />
     </td>
     <td align="center">
       <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Masab-Abbasi&amp;layout=compact&amp;langs_count=6&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=39FF14&amp;text_color=C9D1D9" alt="Masab-Abbasi most used languages" height="165" />
