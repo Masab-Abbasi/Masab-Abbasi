@@ -1,143 +1,135 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:1a1a2e,100:0f2027&height=210&section=header&text=Masab%20Haroon&fontSize=48&fontColor=39FF14&fontAlignY=35&desc=Offensive%20Security%20%7C%20Red%20Teaming%20%7C%20CTF%20Player&descAlignY=55&descAlign=50&animation=fadeIn" />
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0f2027,50:1a1a2e,100:0f2027&amp;height=210&amp;section=header&amp;text=Masab%20Haroon&amp;fontSize=52&amp;fontColor=39FF14&amp;fontAlignY=36&amp;desc=Offensive%20Security%20%7C%20Red%20Teaming%20%7C%20CTF%20Player&amp;descSize=18&amp;descColor=C9D1D9&amp;descAlignY=58&amp;animation=fadeIn" alt="Masab Haroon - Offensive Security, Red Teaming, CTF Player" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=39FF14&center=true&vCenter=true&width=650&lines=Offensive+Security+%2F+Red+Teaming+Practitioner;Web+App+%7C+Network+%7C+Active+Directory;Top+1%25+TryHackMe+%7C+International+CTF+Player+(CTFtime);I+don't+run+exploits+%E2%80%94+I+chain+them." />
+<a href="https://github.com/Masab-Abbasi">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=18&amp;pause=1100&amp;color=39FF14&amp;center=true&amp;vCenter=true&amp;width=700&amp;height=40&amp;lines=Offensive+Security+%2F+Red+Teaming;Web+App+%7C+Internal+Network+%7C+Active+Directory;Top+1%25+TryHackMe+%7C+International+CTF+Player;I+don%27t+run+exploits.+I+chain+them." alt="Animated tagline: Offensive security, red teaming, web app, network and Active Directory. I don't run exploits. I chain them." />
+</a>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/masab-haroon-abbasi-91808b361)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Masab-Abbasi)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=red)](https://tryhackme.com/p/Masab)
-[![CTFtime](https://img.shields.io/badge/CTFtime-000000?style=for-the-badge&logo=ctf&logoColor=white)](https://ctftime.org/team/411257)
-[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:masababbasi850@gmail.com)
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/masab-haroon-abbasi-91808b361)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/Masab)
+[![CTFtime](https://img.shields.io/badge/CTFtime-000000?style=for-the-badge)](https://ctftime.org/team/411257)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:masababbasi850@gmail.com)
 
 </div>
 
-<br>
-
-## 👤 About Me
+<br/>
 
 ```bash
 ┌──(masab㉿kali)-[~]
 └─$ whoami
 
-  ⚔️  Offensive Security / Red Teaming Practitioner
-  🎯  Focus: Web App Pentesting · Red Teaming · Internal Network Pentesting · Active Directory
-  🌍  International CTF player via CTFtime
-  🏆  Top 1% Global — TryHackMe
-  📜  CRTA — Certified Red Team Analyst (Cyber Warfare Labs)
-  📜  Google Cybersecurity Professional Certificate (Coursera)
-  📜  Junior Penetration Tester Path (TryHackMe)
-  🧠  Not chasing tool familiarity — chasing the "why" behind every exploit chain
+  ⚔️  Offensive security / red team practitioner
+  🎯  Web app pentesting · internal network · Active Directory attack paths
+  🌍  International CTF player (CTFtime)
+  🏆  TryHackMe Top 1% global
+  🧠  Not collecting tool names. Chasing the "why" behind every exploit chain.
+
+└─$ cat now.txt
+
+  > turning technique familiarity into independent exploit-chain thinking
+  > documenting the whole journey here: wins, dead ends, and the notes in between
 ```
 
-<br>
+---
 
-## 🎯 Core Expertise
+## 🧭 How I work
 
-| Offensive Security | Assessment Types | Specializations |
-|---|---|---|
-| Web Application Pentesting | Black Box / Grey Box | SQLi · Path Traversal · SSRF · JWT Abuse |
-| Red Teaming | Internal / Assumed Breach | Kerberos & NTLM Attack Paths |
-| Network Pentesting | Internal VAPT | Enumeration → Privesc → Lateral Movement |
-| Active Directory Attacks | AD-focused Internal | BloodHound-mapped Attack Paths |
-| Internal Pentesting | Grey Box | Authentication & API Abuse |
-| Exploit Development | CTF / Practice Ranges | Binary Exploitation Fundamentals |
+Tools are the easy part. What separates a scanner run from a real compromise is the chain: **enumerate, find the weak link, pivot, escalate, prove impact.** I work manually first, reach for automation second, and write up *why* each step worked, including what failed on the way. If a write-up of mine only lists commands, it isn't finished.
 
+> **Rules of engagement:** everything here targets labs I own, intentionally vulnerable machines, or CTF infrastructure. Nothing else.
 
-## 🏴 CTF & Cyber Profiles
+---
+
+## 🧰 Arsenal
 
 <div align="center">
 
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-Top_1%25_Global-212C42?style=for-the-badge&logo=tryhackme&logoColor=red)](https://tryhackme.com/p/Masab)
-[![CTFtime](https://img.shields.io/badge/CTFtime-International_Player-000000?style=for-the-badge&logo=ctf&logoColor=white)](https://ctftime.org/team/411257)
+**Offense**
+
+<table>
+  <tr>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/burpsuite/FF6633" width="44" height="44" alt="Burp Suite" /><br/><sub><b>Burp Suite</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/metasploit/2596CD" width="44" height="44" alt="Metasploit" /><br/><sub><b>Metasploit</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/wireshark/1679A7" width="44" height="44" alt="Wireshark" /><br/><sub><b>Wireshark</b></sub></td>
+    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=kali" width="44" height="44" alt="Kali Linux" /><br/><sub><b>Kali Linux</b></sub></td>
+    <td align="center" width="110"><img src="https://cdn.simpleicons.org/tryhackme/C11111" width="44" height="44" alt="TryHackMe" /><br/><sub><b>TryHackMe</b></sub></td>
+  </tr>
+</table>
+
+`nmap` · `nuclei` · `nikto` · `sqlmap` · `ffuf` · `gobuster` · `hydra`
+`bloodhound` · `sharphound` · `impacket` · `responder` · `kerberos` · `ntlm`
+`ghidra` · `gdb` · `pwntools` · `volatility` · `autopsy`
+
+**Build & automate**
+
+<img src="https://skillicons.dev/icons?i=py,bash,powershell,js,java,cpp,flask&amp;perline=7" alt="Python, Bash, PowerShell, JavaScript, Java, C++, Flask" />
+
+<img src="https://skillicons.dev/icons?i=linux,windows,docker,git,github,vscode&amp;perline=6" alt="Linux, Windows, Docker, Git, GitHub, VS Code" />
 
 </div>
 
-## 📜 Certifications & Training
+---
+
+## 📜 Credentials
 
 <div align="center">
+
+<a href="https://tryhackme.com/p/Masab"><img src="https://tryhackme-badges.s3.amazonaws.com/Masab.png" alt="TryHackMe profile badge for Masab" height="120" /></a>
 
 [![CRTA](https://img.shields.io/badge/CRTA-Certified_Red_Team_Analyst-C41E3A?style=for-the-badge)](https://cyberwarfare.live/)
-[![Google Cybersecurity](https://img.shields.io/badge/Google-Cybersecurity_Professional_Cert-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://www.coursera.org/professional-certificates/google-cybersecurity)
-[![THM Junior Pentester](https://img.shields.io/badge/TryHackMe-Junior_Pentester_Path-212C42?style=for-the-badge&logo=tryhackme&logoColor=red)](https://tryhackme.com/)
+[![Google Cybersecurity](https://img.shields.io/badge/Google-Cybersecurity_Professional_Certificate-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://www.coursera.org/professional-certificates/google-cybersecurity)
+[![THM Junior Pentester](https://img.shields.io/badge/TryHackMe-Junior_Penetration_Tester-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/)
 
 </div>
 
 ---
 
-## 🧰 Tools & Arsenal
-
-**Offensive & Pentesting**
-
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-0868AC?style=for-the-badge&logo=nmap&logoColor=white)
-![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white)
-![Nikto](https://img.shields.io/badge/Nikto-7A0000?style=for-the-badge)
-![Nuclei](https://img.shields.io/badge/Nuclei-262626?style=for-the-badge)
-![SQLMap](https://img.shields.io/badge/SQLMap-1a1a1a?style=for-the-badge)
-![Hydra](https://img.shields.io/badge/Hydra-333333?style=for-the-badge)
-![FFUF](https://img.shields.io/badge/FFUF-7ADA44?style=for-the-badge)
-![Gobuster](https://img.shields.io/badge/Gobuster-00ADD8?style=for-the-badge)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-
-**Active Directory / Internal Network**
-
-![BloodHound](https://img.shields.io/badge/BloodHound-000000?style=for-the-badge)
-![SharpHound](https://img.shields.io/badge/SharpHound-1a1a1a?style=for-the-badge)
-![Impacket](https://img.shields.io/badge/Impacket-333333?style=for-the-badge)
-![Responder](https://img.shields.io/badge/Responder-8B0000?style=for-the-badge)
-![Kerberos](https://img.shields.io/badge/Kerberos-2C2255?style=for-the-badge)
-![NTLM](https://img.shields.io/badge/NTLM-4B0082?style=for-the-badge)
-
-**Exploitation & Reverse Engineering**
-
-![Ghidra](https://img.shields.io/badge/Ghidra-F00000?style=for-the-badge)
-![GDB](https://img.shields.io/badge/GDB-3E4A61?style=for-the-badge)
-![pwntools](https://img.shields.io/badge/pwntools-000000?style=for-the-badge)
-
-**Forensics**
-
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![Volatility](https://img.shields.io/badge/Volatility-4A4A4A?style=for-the-badge)
-![Autopsy](https://img.shields.io/badge/Autopsy-2E2E2E?style=for-the-badge)
-
-**Dev & Automation**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
----
-
-## 💻 Programming & Scripting
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-
-## 🖥️ Operating Systems
-
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Parrot OS](https://img.shields.io/badge/Parrot_OS-14D4C4?style=for-the-badge&logo=parrotsecurity&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
----
-
-## 🧠 Ask Me About
-
-`Web App Pentesting` · `Red Teaming` · `Active Directory Attack Paths` · `Kerberos / NTLM Abuse` · `Network Pentesting` · `CTF Exploit Chains` · `Manual Exploitation` · `Privilege Escalation`
-
----
+## 📊 GitHub Activity
 
 <div align="center">
 
-### 🔥 Currently sharpening: turning technique familiarity into independent exploit-chain thinking.
+<table>
+  <tr>
+    <td align="center">
+      <img src="https://github-readme-stats.vercel.app/api?username=Masab-Abbasi&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=39FF14&amp;text_color=C9D1D9&amp;icon_color=39FF14&amp;ring_color=39FF14&amp;include_all_commits=true" alt="Masab-Abbasi GitHub stats card" height="165" />
+    </td>
+    <td align="center">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Masab-Abbasi&amp;layout=compact&amp;langs_count=6&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=39FF14&amp;text_color=C9D1D9" alt="Masab-Abbasi most used languages" height="165" />
+    </td>
+  </tr>
+</table>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:1a1a2e,100:0f2027&height=150&section=footer&text=COMPROMISE%20THE%20DOMAIN.%20THEN%20EXPLAIN%20HOW.&fontSize=24&fontColor=39FF14&fontAlignY=75" />
+<img src="https://streak-stats.demolab.com/?user=Masab-Abbasi&amp;hide_border=true&amp;background=0D1117&amp;ring=39FF14&amp;fire=39FF14&amp;currStreakNum=39FF14&amp;sideNums=39FF14&amp;currStreakLabel=39FF14&amp;sideLabels=C9D1D9&amp;dates=8B949E&amp;stroke=30363D" alt="Masab-Abbasi contribution streak" />
+
+<details>
+<summary><b>Contribution graph &amp; snake</b></summary>
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Masab-Abbasi&amp;bg_color=0D1117&amp;color=39FF14&amp;line=39FF14&amp;point=FFFFFF&amp;area=true&amp;area_color=39FF14&amp;hide_border=true" alt="Masab-Abbasi contribution activity graph" width="100%" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Masab-Abbasi/Masab-Abbasi/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Masab-Abbasi/Masab-Abbasi/output/github-snake.svg" />
+  <img alt="Snake animation eating my contribution graph" src="https://raw.githubusercontent.com/Masab-Abbasi/Masab-Abbasi/output/github-snake.svg" />
+</picture>
+
+</details>
+
+</div>
+
+---
+
+## 🧠 Ask me about
+
+`Web app pentesting` · `Manual exploitation in Burp` · `SQLi / SSRF / JWT / path traversal` · `Kerberos & NTLM abuse` · `BloodHound attack paths` · `Lateral movement & privesc` · `CTF exploit chains`
+
+<div align="center">
+
+### 🔥 Compromise the domain. Then explain how.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0f2027,50:1a1a2e,100:0f2027&amp;height=130&amp;section=footer" alt="" width="100%" />
 
 </div>
